@@ -1,0 +1,85 @@
+.main {
+     font-family: "Roboto", sans-serif;
+    height: auto;
+    overflow-y: auto;
+   
+}
+
+.section {
+    padding: 5px;
+    /* background-image: url('/assets/images/background.avif'); */
+    background-color: #7fddffc7;
+    height: 500px;
+
+}
+
+.head {
+    display: flex;
+    padding: 5px;
+    gap: 20px;
+    border: 1px solid white;
+    background-color: rgb(180, 128, 228);
+    height: 50px;
+    margin-left: 300px;
+    width: 575px;
+    margin-top: 20px;
+    align-items: center;
+}
+
+.try {
+width: 193px;
+    height: 46px;
+    border-radius: 52px;
+    background-color: darkred;
+    color: white;
+    cursor: pointer;
+}
+.try2 {
+width: 193px;
+    height: 46px;
+    border-radius: 52px;
+    background-color: #3989e9;
+    color: white;
+    cursor: pointer;
+}
+
+.memorae {
+    color: white;
+    font-size: 30px;
+}
+
+.price {
+    color: white;
+    font-size: 20px;
+}
+.memorae:hover {
+    text-decoration: underline;
+    color: yellow;
+    cursor: pointer;
+}
+.price:hover {
+    text-decoration: underline;
+    color: yellow;
+    cursor: pointer;
+}
+.title{
+    font-size: 60px;
+    text-align: center;
+}
+.rating{
+    display: flex;
+    gap: 20px;
+    width: 350px;
+    height: 50px;
+    margin-top: 50px;
+    margin-left: 400px;
+}
+.icons{
+    display: grid;
+    padding: 10px;
+    margin-top: -50px;
+}
+.info{
+    display: flex;
+    gap: 385px;
+}
